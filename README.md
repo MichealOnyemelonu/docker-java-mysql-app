@@ -1,4 +1,4 @@
-#### This project is for the Devops bootcamp exercise for 
-#### "Containers - Docker" 
+#### Dockerized Java App with MySQL & phpMyAdmin using Docker Compose 
+#### 
 
 
